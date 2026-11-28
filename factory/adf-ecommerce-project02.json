@@ -1,0 +1,16 @@
+{
+	"name": "adf-ecommerce-project02",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "e1c61356-09a8-4215-ae2b-d3d7af071e84",
+		"tenantId": "27aa6358-5584-4b0b-887d-d422defd9d51"
+	}
+}
