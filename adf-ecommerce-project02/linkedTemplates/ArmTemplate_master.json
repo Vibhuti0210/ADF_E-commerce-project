@@ -7,13 +7,13 @@
 			"metadata": "Data Factory name",
 			"defaultValue": "adf-ecommerce-project02"
 		},
-		"ls_e_commerce_connectionString": {
-			"type": "secureString",
-			"metadata": "Secure string for 'connectionString' of 'ls_e_commerce'"
-		},
 		"ls_AzureSQL_Ecommerce_password": {
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'ls_AzureSQL_Ecommerce'"
+		},
+		"ls_e_commerce_connectionString": {
+			"type": "secureString",
+			"metadata": "Secure string for 'connectionString' of 'ls_e_commerce'"
 		},
 		"ls_AzureSQL_Ecommerce_properties_typeProperties_server": {
 			"type": "string",
@@ -54,11 +54,11 @@
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
 					},
-					"ls_e_commerce_connectionString": {
-						"value": "[parameters('ls_e_commerce_connectionString')]"
-					},
 					"ls_AzureSQL_Ecommerce_password": {
 						"value": "[parameters('ls_AzureSQL_Ecommerce_password')]"
+					},
+					"ls_e_commerce_connectionString": {
+						"value": "[parameters('ls_e_commerce_connectionString')]"
 					},
 					"ls_AzureSQL_Ecommerce_properties_typeProperties_server": {
 						"value": "[parameters('ls_AzureSQL_Ecommerce_properties_typeProperties_server')]"
