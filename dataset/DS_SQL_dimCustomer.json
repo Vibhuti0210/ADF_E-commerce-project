@@ -1,0 +1,33 @@
+{
+	"name": "DS_SQL_dimCustomer",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_AzureSQL_Ecommerce",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "customer_id",
+				"type": "varchar"
+			},
+			{
+				"name": "customer_name",
+				"type": "varchar"
+			},
+			{
+				"name": "region",
+				"type": "varchar"
+			},
+			{
+				"name": "signup_date",
+				"type": "date"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "dim_Customer"
+		}
+	}
+}

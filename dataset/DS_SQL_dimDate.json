@@ -1,0 +1,45 @@
+{
+	"name": "DS_SQL_dimDate",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_AzureSQL_Ecommerce",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "full_date",
+				"type": "date"
+			},
+			{
+				"name": "day_number",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "month_number",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "month_name",
+				"type": "varchar"
+			},
+			{
+				"name": "quarter_number",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "year_number",
+				"type": "int",
+				"precision": 10
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "dim_Date"
+		}
+	}
+}

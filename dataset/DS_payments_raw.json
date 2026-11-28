@@ -1,5 +1,5 @@
 {
-	"name": "ds_payments_raw",
+	"name": "DS_payments_raw",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "ls_e_commerce",

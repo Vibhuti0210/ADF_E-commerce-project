@@ -1,0 +1,35 @@
+{
+	"name": "DS_SQL_factPayments",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_AzureSQL_Ecommerce",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "payment_id",
+				"type": "varchar"
+			},
+			{
+				"name": "order_id",
+				"type": "varchar"
+			},
+			{
+				"name": "payment_amount",
+				"type": "decimal",
+				"precision": 12,
+				"scale": 2
+			},
+			{
+				"name": "payment_status",
+				"type": "varchar"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "fact_Payments"
+		}
+	}
+}

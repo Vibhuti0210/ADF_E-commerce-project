@@ -1,5 +1,5 @@
 {
-	"name": "ds_customers_raw",
+	"name": "DS_customers_raw",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "ls_e_commerce",
