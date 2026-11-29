@@ -822,7 +822,8 @@
 								"typeConversion": true,
 								"typeConversionSettings": {
 									"allowDataTruncation": true,
-									"treatBooleanAsNumber": false
+									"treatBooleanAsNumber": false,
+									"dateTimeFormat": "dd-MM-yyyy"
 								}
 							}
 						},
@@ -928,7 +929,8 @@
 								"typeConversion": true,
 								"typeConversionSettings": {
 									"allowDataTruncation": true,
-									"treatBooleanAsNumber": false
+									"treatBooleanAsNumber": false,
+									"dateTimeFormat": "dd-MM-yyyy"
 								}
 							}
 						},
