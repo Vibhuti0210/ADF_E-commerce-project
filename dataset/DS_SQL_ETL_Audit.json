@@ -1,0 +1,46 @@
+{
+	"name": "DS_SQL_ETL_Audit",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_AzureSQL_Ecommerce",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": [
+			{
+				"name": "run_id",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "run_date",
+				"type": "datetime2",
+				"scale": 7
+			},
+			{
+				"name": "dataset_name",
+				"type": "varchar"
+			},
+			{
+				"name": "input_rows",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "loaded_rows",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "rejected_rows",
+				"type": "int",
+				"precision": 10
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "etl_Audit"
+		}
+	}
+}
