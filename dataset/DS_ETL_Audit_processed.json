@@ -1,0 +1,45 @@
+{
+	"name": "DS_ETL_Audit_processed",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_e_commerce",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "etl_run_summary.csv",
+				"folderPath": "processed",
+				"container": "ecommerce-data"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "run_date",
+				"type": "String"
+			},
+			{
+				"name": "dataset",
+				"type": "String"
+			},
+			{
+				"name": "input_rows",
+				"type": "String"
+			},
+			{
+				"name": "processed_rows",
+				"type": "String"
+			},
+			{
+				"name": "rejected_rows",
+				"type": "String"
+			}
+		]
+	}
+}

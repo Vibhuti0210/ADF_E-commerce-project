@@ -1,0 +1,49 @@
+{
+	"name": "DS_date_processed",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_e_commerce",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "dim_date.csv",
+				"folderPath": "processed",
+				"container": "ecommerce-data"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "full_date",
+				"type": "String"
+			},
+			{
+				"name": "day_number",
+				"type": "String"
+			},
+			{
+				"name": "month_number",
+				"type": "String"
+			},
+			{
+				"name": "month_name",
+				"type": "String"
+			},
+			{
+				"name": "quarter_number",
+				"type": "String"
+			},
+			{
+				"name": "year_number",
+				"type": "String"
+			}
+		]
+	}
+}

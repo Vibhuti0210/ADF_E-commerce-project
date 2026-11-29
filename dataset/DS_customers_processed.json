@@ -1,0 +1,41 @@
+{
+	"name": "DS_customers_processed",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_e_commerce",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "processed_customers.csv",
+				"folderPath": "processed",
+				"container": "ecommerce-data"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "customer_id",
+				"type": "String"
+			},
+			{
+				"name": "customer_name",
+				"type": "String"
+			},
+			{
+				"name": "region",
+				"type": "String"
+			},
+			{
+				"name": "signup_date",
+				"type": "String"
+			}
+		]
+	}
+}

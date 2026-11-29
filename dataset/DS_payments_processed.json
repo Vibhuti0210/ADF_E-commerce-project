@@ -1,0 +1,41 @@
+{
+	"name": "DS_payments_processed",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_e_commerce",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "processed_payments.csv",
+				"folderPath": "processed",
+				"container": "ecommerce-data"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "payment_id",
+				"type": "String"
+			},
+			{
+				"name": "order_id",
+				"type": "String"
+			},
+			{
+				"name": "payment_amount",
+				"type": "String"
+			},
+			{
+				"name": "payment_status",
+				"type": "String"
+			}
+		]
+	}
+}
