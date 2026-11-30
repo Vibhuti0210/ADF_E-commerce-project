@@ -49,7 +49,7 @@ The database follows a dimensional modelling approach with dimension and fact ta
 ### Dimension Tables
 
 - `dim_Customer` — Stores customer details and region information.
-- `dim_Date` — Stores calendar details such as day, month, quarter, and year.
+- `dim_Date` — Stores calendar details.
 
 ### Fact Tables
 
@@ -64,7 +64,7 @@ The dimension and fact tables are connected using primary and foreign keys to su
 
 ## Python ETL Process
 
-The Python ETL workflow was implemented in `01_Source_Profiling.ipynb`.
+The Python ETL workflow was implemented in `Source_Profiling.ipynb`.
 
 ### Extract
 - Read the three source CSV files using Pandas.
@@ -93,7 +93,7 @@ Generated the following output files:
 
 An Azure Data Factory instance named `ADF_ECommerce_Project` was created.
 
-The pipeline `PL_ECommerce_Batch_Ingestion` contains five Copy Data activities:
+The pipeline `PL_Batch_Ingestion` contains five Copy Data activities:
 
 - `Copy_Customers`
 - `Copy_Date`
